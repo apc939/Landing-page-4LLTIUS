@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4LLTIUS | High Performance & Deep Recovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <nav class="nav">
+      <a href="#hero" class="nav__brand" aria-label="4LLTIUS">
+        <span><span class="nav__brand-digit">4</span><span class="nav__brand-text">LLTIUS</span></span>
+      </a>
+      <div class="nav__links" role="navigation" aria-label="Principal">
+        <a href="#vision">Visión</a>
+        <a href="#grupos">Grupos</a>
+        <a href="#protocolos">Protocolos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#cta">Newsletter</a>
+      </div>
+    </nav>
+    <div class="hero__content">
+      <p class="hero__tag">The future of sports medicine</p>
+      <h1>High performance and deep recovery for life and for all</h1>
+      <p class="hero__subtitle">Tecnología, ciencia y humanismo al servicio del bienestar y el rendimiento.</p>
+      <button class="btn btn--primary" data-scroll="#grupos">Únete a 4LLTIUS</button>
+    </div>
+    <div class="hero__media" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="section section--narrow" id="vision">
+      <div class="section__eyebrow">Nuestra Esencia</div>
+      <h2>Innovación, datos y empatía para transformar el alto rendimiento</h2>
+      <p>
+        4LLTIUS integra tecnologías biométricas, analítica avanzada y modelos de inteligencia artificial para personalizar
+        protocolos de entrenamiento y recuperación. Nuestros equipos multidisciplinarios combinan la evidencia científica
+        más reciente con la experiencia clínica para acelerar resultados sostenibles y saludables.
+      </p>
+    </section>
+
+    <section class="section section--contrast" id="grupos">
+      <div class="section__header">
+        <div class="section__eyebrow">Grupos de lanzamiento</div>
+        <h2>Tres programas hacia un mismo propósito: elevar tu potencial</h2>
+        <p>Selecciona tu enfoque para iniciar con un video introductorio y acceder a tu evaluación inicial.</p>
+      </div>
+      <div class="cards">
+        <article class="card" data-video="https://www.youtube.com/embed/tgbNymZ7vqY" data-form="#form-obesidad">
+          <div class="card__header">
+            <h3>Obesidad</h3>
+            <p>Rediseña tu metabolismo y recupera tu energía vital con protocolos supervisados.</p>
+          </div>
+          <button class="card__cta" aria-label="Abrir video de onboarding para Obesidad">
+            Ver onboarding
+          </button>
+        </article>
+        <article class="card" data-video="https://www.youtube.com/embed/2LsgLzYwWKg" data-form="#form-running">
+          <div class="card__header">
+            <h3>Running</h3>
+            <p>Optimiza tu zancada, velocidad y recuperación para competir sin comprometer tu bienestar.</p>
+          </div>
+          <button class="card__cta" aria-label="Abrir video de onboarding para Running">
+            Ver onboarding
+          </button>
+        </article>
+        <article class="card" data-video="https://www.youtube.com/embed/J---aiyznGQ" data-form="#form-adulto">
+          <div class="card__header">
+            <h3>Adulto mayor</h3>
+            <p>Fuerza, equilibrio y vitalidad para una vida longeva y en plenitud.</p>
+          </div>
+          <button class="card__cta" aria-label="Abrir video de onboarding para Adulto Mayor">
+            Ver onboarding
+          </button>
+        </article>
+      </div>
+      <div id="evaluation-root" class="evaluation-root" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="protocolos">
+      <div class="section__eyebrow">Protocolos innovadores</div>
+      <div class="protocols">
+        <div class="protocols__content">
+          <h2>Metodologías diseñadas para reescribir tu historia</h2>
+          <p>
+            Cada grupo trabaja con ciclos de evaluación continua, prescripción precisa y biofeedback en tiempo real.
+            Unimos movimiento, nutrición y estrategias de recuperación para crear avances medibles.
+          </p>
+        </div>
+        <ul class="protocols__list">
+          <li>
+            <span class="protocols__label">Diagnóstico profundo</span>
+            Sensores, resonancias y análisis sanguíneos se integran en nuestro motor de IA para definir tu punto de partida.
+          </li>
+          <li>
+            <span class="protocols__label">Plan dinámico</span>
+            Ajustamos cargas, intensidades y descansos con datos diarios para mantener un progreso seguro.
+          </li>
+          <li>
+            <span class="protocols__label">Comunidad experta</span>
+            Coaches, médicos y fisioterapeutas en contacto constante para sostener tu motivación y resolver dudas.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--contrast" id="comunidad">
+      <div class="community">
+        <h2>Haz parte de la comunidad que vibra con el bienestar integral</h2>
+        <p>
+          Accede a encuentros exclusivos y sesiones de eduación con profesionales del bienestar y el rendimiento humano.
+          Comparte tu evolución, aprende de otros y mantén un circuito de apoyo que trasciende el entrenamiento y el ejercicio para el bienestar.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--narrow" id="equipo">
+      <div class="section__eyebrow">Equipo 4LLTIUS</div>
+      <h2>Especialistas que combinan ciencia, data y empatía</h2>
+      <div class="team">
+        <article class="team__member">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80" alt="Retrato del Dr. Andrés Parra" loading="lazy" />
+          <div>
+            <h3>Dr. Andrés Parra</h3>
+            <p>Director Médico. Lidera la integración clínica y la estrategia de recuperación avanzada.</p>
+          </div>
+        </article>
+        <article class="team__member">
+          <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=400&q=80" alt="Retrato del Dr. Andrés Guerrero" loading="lazy" />
+          <div>
+            <h3>Dr. Andrés Guerrero</h3>
+            <p>Chief Science Officer. Dirige los algoritmos de IA y el análisis de datos biométricos.</p>
+          </div>
+        </article>
+        <article class="team__member">
+          <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?auto=format&fit=crop&w=400&q=80" alt="Retrato del Dr. Ronald Arana" loading="lazy" />
+          <div>
+            <h3>Dr. Ronald Arana</h3>
+            <p>Head Coach. Conduce la implementación de los protocolos de alto rendimiento y control neuromuscular.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--cta" id="cta">
+      <div class="cta">
+        <h2>Suscribete a nuestro newsletter semanal exclusivo</h2>
+        <p>Recibe información educativa sobre las ciencias del deporte y el bienestar de la mano de profesionales.</p>
+        <form class="cta__form" id="newsletter-form">
+          <label class="sr-only" for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu @email.com" required />
+          <button type="submit" class="btn btn--primary">Suscribirme</button>
+        </form>
+        <p class="cta__note">¿Listo para iniciar ahora mismo? Elige un grupo y comienza tu evaluación.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" aria-labelledby="modal-title" role="dialog">
+    <div class="modal__backdrop" data-close="true"></div>
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Cerrar">×</button>
+      <h2 id="modal-title" class="sr-only">Onboarding del programa</h2>
+      <div class="modal__video">
+        <iframe id="modal-video" src="" title="Video onboarding" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" data-close="true">Cerrar</button>
+        <a id="modal-form-link" class="btn btn--primary" href="#evaluation-root">Comenzar evaluación</a>
+      </div>
+    </div>
+  </div>
+
+  <template id="form-obesidad">
+    <section class="evaluation" aria-label="Evaluación inicial obesidad">
+      <h3>Evaluación inicial: Obesidad</h3>
+      <p>Comparte tus objetivos para diseñar tu plan personalizado. (Formulario próximamente).</p>
+    </section>
+  </template>
+  <template id="form-running">
+    <section class="evaluation" aria-label="Evaluación inicial running">
+      <h3>Evaluación inicial: Running</h3>
+      <p>Conoce tus métricas base y recibe tus primeras recomendaciones. (Formulario próximamente).</p>
+    </section>
+  </template>
+  <template id="form-adulto">
+    <section class="evaluation" aria-label="Evaluación inicial adulto mayor">
+      <h3>Evaluación inicial: Adulto mayor</h3>
+      <p>Descubre tu punto de partida y estrategias de vitalidad. (Formulario próximamente).</p>
+    </section>
+  </template>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
